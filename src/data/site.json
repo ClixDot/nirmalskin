@@ -1,0 +1,1822 @@
+{
+ "nav": [
+  {
+   "t": "About Us",
+   "h": "",
+   "c": [
+    {
+     "t": "About Dr. K. C. Nischal",
+     "h": "/about-doctor-kc-nischal"
+    },
+    {
+     "t": "About Dr. Urmila Nischal",
+     "h": "/about-doctor-urmila-nischal"
+    },
+    {
+     "t": "About Nirmal Skin & Hair Clinic",
+     "h": "/about-nirmal-skin-hair-clinic"
+    },
+    {
+     "t": "Our Team",
+     "h": "/our-team"
+    }
+   ]
+  },
+  {
+   "t": "Skin",
+   "h": "/services/skin-treatment",
+   "c": [
+    {
+     "t": "Pimples / Acne",
+     "h": "/skin-treatment/pimples-acne",
+     "c": [
+      {
+       "t": "Acne Treatment",
+       "h": "/acne-treatment"
+      },
+      {
+       "t": "Body Acne",
+       "h": "/body-acne"
+      },
+      {
+       "t": "Face Acne",
+       "h": "/bookanappointment"
+      }
+     ]
+    },
+    {
+     "t": "Acne Scars",
+     "h": "/bookanappointment"
+    },
+    {
+     "t": "Pigmentation and Spots",
+     "h": "/skin-treatment/pigments-spots",
+     "c": [
+      {
+       "t": "Acne marks",
+       "h": "/acne-marks"
+      },
+      {
+       "t": "Melasma",
+       "h": "/melasma-treatment"
+      },
+      {
+       "t": "Freckles",
+       "h": "/freckles"
+      },
+      {
+       "t": "Acanthosis Nigricans",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Age Spots",
+       "h": "/age-spots"
+      },
+      {
+       "t": "Dark Circles",
+       "h": "/dark-circles"
+      },
+      {
+       "t": "Dark Underarms",
+       "h": "/dark-underarms"
+      },
+      {
+       "t": "Pigmentary Demarcation Lines",
+       "h": "/pigmentary-demarcation-lines"
+      },
+      {
+       "t": "Dark Neck",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Pico Laser",
+       "h": "/bookanappointment"
+      }
+     ]
+    },
+    {
+     "t": "Dull Skin",
+     "h": "/bookanappointment"
+    },
+    {
+     "t": "Sensitive Skin",
+     "h": "/sensitive-skin-treatment"
+    },
+    {
+     "t": "Aging Skin",
+     "h": "/aging-skin"
+    },
+    {
+     "t": "Skin Growths",
+     "h": "/bookanappointment",
+     "c": [
+      {
+       "t": "Skin Tags / Acrochordans",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Dermatosis Papulosa Nigra",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Warts / Verruca",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Fibrokeratoma",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Pyogenic Granuloma",
+       "h": "/bookanappointment"
+      }
+     ]
+    },
+    {
+     "t": "Facial Wrinkles",
+     "h": "/anti-wrinkle-injection"
+    },
+    {
+     "t": "Facial Sag",
+     "h": "/bookanappointment"
+    },
+    {
+     "t": "Excess Sweating",
+     "h": "/bookanappointment"
+    },
+    {
+     "t": "Stretch Marks",
+     "h": "/bookanappointment"
+    },
+    {
+     "t": "General Dermatology",
+     "h": "/bookanappointment"
+    }
+   ]
+  },
+  {
+   "t": "Hair",
+   "h": "/services/hair-treatment",
+   "c": [
+    {
+     "t": "Hair fall / Hair loss",
+     "h": "/hair-treatment/hair-fall",
+     "c": [
+      {
+       "t": "Hair Fall in Men",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Hair Fall in Women",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Hairloss / Baldness",
+       "h": "/baldness"
+      },
+      {
+       "t": "Alopecia Areata Treatment",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Scarring Alopecia",
+       "h": "/bookanappointment"
+      }
+     ]
+    },
+    {
+     "t": "Itchy Scalp",
+     "h": "/bookanappointment",
+     "c": [
+      {
+       "t": "Dandruff",
+       "h": "/bookanappointment"
+      }
+     ]
+    },
+    {
+     "t": "Painful Scalp",
+     "h": "/bookanappointment",
+     "c": [
+      {
+       "t": "Scalp Boils",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Trichodynia",
+       "h": "/bookanappointment"
+      }
+     ]
+    },
+    {
+     "t": "Premature Greying",
+     "h": "/bookanappointment"
+    },
+    {
+     "t": "Split Hairs / Weathering",
+     "h": "/bookanappointment"
+    },
+    {
+     "t": "Unwanted Hair Women",
+     "h": "/bookanappointment"
+    },
+    {
+     "t": "Unwanted Hair Men",
+     "h": "/bookanappointment"
+    }
+   ]
+  },
+  {
+   "t": "Body",
+   "h": "/bookanappointment",
+   "c": [
+    {
+     "t": "Body Contouring",
+     "h": "/bookanappointment"
+    },
+    {
+     "t": "Body Lightening",
+     "h": "/bookanappointment"
+    }
+   ]
+  },
+  {
+   "t": "Treatments",
+   "h": "/services/treatments",
+   "c": [
+    {
+     "t": "Pimples / Acne",
+     "h": "/bookanappointment",
+     "c": [
+      {
+       "t": "Acne Peels",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Light Therapy",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Energy based",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Laser Based",
+       "h": "/bookanappointment"
+      }
+     ]
+    },
+    {
+     "t": "Acne Scars",
+     "h": "/treatments/acne-scars",
+     "c": [
+      {
+       "t": "Tixel",
+       "h": "/tixel"
+      },
+      {
+       "t": "Laser Based",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Microneedling",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Radiofrequency Microneedling",
+       "h": "/microneedle-radiofrequency-treatment"
+      },
+      {
+       "t": "Growth Factor Concentrate",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Pico Laser",
+       "h": "/bookanappointment"
+      }
+     ]
+    },
+    {
+     "t": "Pigmentation and Spots",
+     "h": "/treatments/pigments-spots",
+     "c": [
+      {
+       "t": "Lightening Peels",
+       "h": "/chemical-peels"
+      },
+      {
+       "t": "Laser Toning",
+       "h": "/laser-toning"
+      },
+      {
+       "t": "Carbon Laser Toning",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Growth Factor Concentrate",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Pico Laser",
+       "h": "/bookanappointment"
+      }
+     ]
+    },
+    {
+     "t": "Dark Circles",
+     "h": "/bookanappointment",
+     "c": [
+      {
+       "t": "Lightening Peels",
+       "h": "/chemical-peels"
+      },
+      {
+       "t": "Growth Factor Concentrate",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Skin Boosters",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Carbon Laser Toning",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Tear Trough Filling",
+       "h": "/bookanappointment"
+      }
+     ]
+    },
+    {
+     "t": "Dark Neck & Underarms",
+     "h": "/bookanappointment",
+     "c": [
+      {
+       "t": "Lightening Peels",
+       "h": "/chemical-peels"
+      },
+      {
+       "t": "Laser Based",
+       "h": "/bookanappointment"
+      }
+     ]
+    },
+    {
+     "t": "Sensitive Skin",
+     "h": "/treatments/sensitive-skin",
+     "c": [
+      {
+       "t": "Mesoporation",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Photofacial",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "HydraFacial MD™",
+       "h": "/hydrafacial-md-treatment"
+      }
+     ]
+    },
+    {
+     "t": "Wrinkle Reduction",
+     "h": "/bookanappointment",
+     "c": [
+      {
+       "t": "Wrinkle Relaxation",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Wrinkle Stretch",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Collagen Induction Therapy",
+       "h": "/bookanappointment"
+      }
+     ]
+    },
+    {
+     "t": "Facial Contouring",
+     "h": "/bookanappointment",
+     "c": [
+      {
+       "t": "Face Tightening",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Volume Replacement / Dermal Fillers",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "HIFU",
+       "h": "/bookanappointment"
+      }
+     ]
+    },
+    {
+     "t": "Stretch Mark Reduction",
+     "h": "/bookanappointment",
+     "c": [
+      {
+       "t": "Tixel",
+       "h": "/tixel"
+      },
+      {
+       "t": "Laser Based",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Radiofrequency Microneedling",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Growth Factor Concentrate",
+       "h": "/bookanappointment"
+      }
+     ]
+    },
+    {
+     "t": "Skin Growths & Warts",
+     "h": "/bookanappointment",
+     "c": [
+      {
+       "t": "Radiofrequency Ablation",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Laser Ablation",
+       "h": "/bookanappointment"
+      }
+     ]
+    },
+    {
+     "t": "Hair Regrowth",
+     "h": "/bookanappointment",
+     "c": [
+      {
+       "t": "Light Therapy",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Mesotherapy",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Growth Factor Concentrate",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "HydraFacial Keravive",
+       "h": "/bookanappointment"
+      }
+     ]
+    },
+    {
+     "t": "Alopecia areata Regrowth",
+     "h": "/bookanappointment",
+     "c": [
+      {
+       "t": "Intralesional Therapy",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Topical Immunomodulation",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Growth Factor Concentrate",
+       "h": "/bookanappointment"
+      }
+     ]
+    },
+    {
+     "t": "Unwanted Hair Reduction",
+     "h": "/treatments/unwanted-hair-reduction",
+     "c": [
+      {
+       "t": "Laser Hair Removal",
+       "h": "/laser-hair-removal"
+      },
+      {
+       "t": "Electrolysis",
+       "h": "/bookanappointment"
+      }
+     ]
+    },
+    {
+     "t": "Body Contouring",
+     "h": "/bookanappointment",
+     "c": [
+      {
+       "t": "Mesolipolysis",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Body tightening",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "HIFU",
+       "h": "/bookanappointment"
+      }
+     ]
+    },
+    {
+     "t": "Body Lightening",
+     "h": "/bookanappointment",
+     "c": [
+      {
+       "t": "Lightening Peels",
+       "h": "/chemical-peels"
+      },
+      {
+       "t": "Lightening Lasers",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Antioxidant Infusion",
+       "h": "/bookanappointment"
+      }
+     ]
+    },
+    {
+     "t": "Feminine Aesthetics",
+     "h": "/bookanappointment",
+     "c": [
+      {
+       "t": "Lightening Peels",
+       "h": "/chemical-peels"
+      },
+      {
+       "t": "Lightening Lasers",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Exilis Femme 360",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Growth Factor Concentrate",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Unwanted Hair Women",
+       "h": "/bookanappointment"
+      }
+     ]
+    },
+    {
+     "t": "Masculine Aesthetics",
+     "h": "/bookanappointment",
+     "c": [
+      {
+       "t": "Laser Hair Reduction",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Laser Ablation for Genetal Growth",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Radiofrequency Ablation",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Lightening Lasers",
+       "h": "/bookanappointment"
+      },
+      {
+       "t": "Lightening Peels",
+       "h": "/chemical-peels"
+      }
+     ]
+    },
+    {
+     "t": "Tattoo Removal",
+     "h": "/bookanappointment",
+     "c": [
+      {
+       "t": "Pico Laser",
+       "h": "/bookanappointment"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "HydraFacial MD™ & Medifacials",
+   "h": "/services/hydrafacial-md-medifacials",
+   "c": [
+    {
+     "t": "Hydrafacial MD™",
+     "h": "/hydrafacial-md-treatment"
+    },
+    {
+     "t": "Hydrafacial Keravive",
+     "h": "/bookanappointment"
+    }
+   ]
+  }
+ ],
+ "cats": [
+  {
+   "slug": "skin-treatment",
+   "name": "Skin Treatment",
+   "desc": "A comprehensive range of world-class skin treatments such as laser toning, dark spots, chemical peels etc.",
+   "img": "/images/t/service_category-image-1663581842.webp",
+   "banner": "/images/t/service_category-image-1663581842_banner.webp",
+   "subs": [
+    "pimples-acne",
+    "sensitive-skin",
+    "facial-wrinkles",
+    "pigments-spots",
+    "facial-rejuvenation",
+    "facial-contouring",
+    "acne-skin-resurfacing",
+    "aging-skin"
+   ]
+  },
+  {
+   "slug": "hair-treatment",
+   "name": "Hair Treatment",
+   "desc": "A comprehensive range of world-class hair treatments such as mesotherapy, hair loss treatment, hair transplant etc.",
+   "img": "/images/t/service_category-image-1663582241.webp",
+   "banner": "/images/t/service_category-image-1663582241_banner.webp",
+   "subs": [
+    "hair-fall"
+   ]
+  },
+  {
+   "slug": "treatments",
+   "name": "Treatments",
+   "desc": "",
+   "img": "/images/t/service_category-image-1664188922.webp",
+   "banner": "/images/t/service_category-image-1664188922_banner.webp",
+   "subs": [
+    "acne-scars",
+    "unwanted-hair-reduction"
+   ]
+  },
+  {
+   "slug": "hydrafacial-md-medifacials",
+   "name": "HydraFacial MD™ & Medifacials",
+   "desc": "HydraFacial MD™ & Medifacials Treatment is a resurfacing treatment that helps to clear the pores when hydrating the skin.",
+   "img": "/images/t/service_category-image-1664189981.webp",
+   "banner": "/images/t/service_category-image-1664189981_banner.webp",
+   "subs": [
+    "hydrafacial-md-treatment"
+   ]
+  }
+ ],
+ "subs": {
+  "acne-scars": {
+   "slug": "acne-scars",
+   "cat": "treatments",
+   "name": "Acne Scars",
+   "title": "Acne Scars",
+   "img": "/images/t/service-image-1662555185.webp",
+   "list": [
+    {
+     "slug": "tixel",
+     "name": "Tixel",
+     "desc": "Tixel is a novel technology which is based on thermo-mechanical-fractional ablation of the skin.",
+     "img": "/images/t/service-image-1662555185.webp"
+    }
+   ]
+  },
+  "acne-skin-resurfacing": {
+   "slug": "acne-skin-resurfacing",
+   "cat": "skin-treatment",
+   "name": "Acne & Skin Resurfacing",
+   "title": "Acne & Skin Resurfacing",
+   "img": "/images/t/service-image-1661165898.webp",
+   "list": [
+    {
+     "slug": "microneedle-radiofrequency-treatment",
+     "name": "Radiofrequency Microneedling",
+     "desc": "Microneedle Radiofrequency (MnRF) treatment is a novel Radiofrequency based treatment...",
+     "img": "/images/t/service-image-1661165898.webp"
+    }
+   ]
+  },
+  "aging-skin": {
+   "slug": "aging-skin",
+   "cat": "skin-treatment",
+   "name": "Aging Skin",
+   "title": "Aging Skin",
+   "img": "/images/t/service-image-1664256366.webp",
+   "list": [
+    {
+     "slug": "aging-skin",
+     "name": "Aging Skin",
+     "desc": "Aging Skin is a combination of features with pigmentation, wrinkles, grooves, open pores, sag, hallowness in some areas of face and bulges in other.",
+     "img": "/images/t/service-image-1664256366.webp"
+    }
+   ]
+  },
+  "facial-contouring": {
+   "slug": "facial-contouring",
+   "cat": "skin-treatment",
+   "name": "Facial Contouring",
+   "title": "Facial Contouring",
+   "img": "/images/t/service-image-1664256913.webp",
+   "list": []
+  },
+  "facial-rejuvenation": {
+   "slug": "facial-rejuvenation",
+   "cat": "skin-treatment",
+   "name": "Facial Rejuvenation",
+   "title": "Facial Rejuvenation",
+   "img": "/images/t/service-image-1662628228.webp",
+   "list": [
+    {
+     "slug": "chemical-peels",
+     "name": "Chemical peels",
+     "desc": "Chemical peels are an Office based procedure done by Dermatologists to treat various skin issues.",
+     "img": "/images/t/service-image-1662628228.webp"
+    }
+   ]
+  },
+  "facial-wrinkles": {
+   "slug": "facial-wrinkles",
+   "cat": "skin-treatment",
+   "name": "Facial Wrinkles",
+   "title": "Facial Wrinkles",
+   "img": "/images/t/service-image-1661711212_image.webp",
+   "list": [
+    {
+     "slug": "anti-wrinkle-injection",
+     "name": "Anti Wrinkle Injection",
+     "desc": "Botulinum toxin injection is a popular and well-studied treatment for the relaxation of wrinkles.",
+     "img": "/images/t/service-image-1661711212_image.webp"
+    }
+   ]
+  },
+  "hair-fall": {
+   "slug": "hair-fall",
+   "cat": "hair-treatment",
+   "name": "Hair fall / Hair loss",
+   "title": "Hair Care Treatment",
+   "img": "/images/t/service-image-1662578562.webp",
+   "list": [
+    {
+     "slug": "baldness",
+     "name": "Baldness",
+     "desc": "Baldness or Androgenetic alopecia is a common cosmetic issue affecting both men and women as well as teenagers and adults.",
+     "img": "/images/t/service-image-1662578562.webp"
+    }
+   ]
+  },
+  "pigments-spots": {
+   "slug": "pigments-spots",
+   "cat": "skin-treatment",
+   "name": "Pigmentation and Spots",
+   "title": "Pigmentation and Spots",
+   "img": "/images/t/service-image-1664171632.webp",
+   "list": [
+    {
+     "slug": "melasma-treatment",
+     "name": "Melasma",
+     "desc": "Melasma is a common pigmentation issue in India. Melasma presents as dark colored patches...",
+     "img": "/images/t/service-image-1664171632.webp"
+    },
+    {
+     "slug": "laser-toning",
+     "name": "Laser Toning",
+     "desc": "It’s a treatment wherein very low laser energy using a Q switched Nd YAG laser is passed on to the skin.",
+     "img": "/images/t/service-image-1662579663.webp"
+    },
+    {
+     "slug": "age-spots",
+     "name": "Age Spots",
+     "desc": "Age spots are also called as Sun spots, Solar Lentigines or Liver spots. Age spots are light to dark brown-colored spots and patches seen in exposed parts.",
+     "img": "/images/t/service-image-1664256055.webp"
+    },
+    {
+     "slug": "dark-circles",
+     "name": "Dark Circles",
+     "desc": "Dark circles (Periorbital Hyperpigmentation) refer to darkening skin around the eyes. This is a very common skin condition in India across all age groups.",
+     "img": "/images/t/service-image-1664256913.webp"
+    },
+    {
+     "slug": "dark-underarms",
+     "name": "Dark Underarms",
+     "desc": "Dark underarms are one of the common skin concerns in men and women. Often there is mild skin textural variation along with color variation.",
+     "img": "/images/t/service-image-1664257147.webp"
+    },
+    {
+     "slug": "freckles",
+     "name": "Freckles",
+     "desc": "Freckles are dark spots which commonly occur on sun-exposed parts of the face, viz., cheeks, nose and forehead.",
+     "img": "/images/t/service-image-1664256740.webp"
+    },
+    {
+     "slug": "pigmentary-demarcation-lines",
+     "name": "Pigmentary Demarcation Lines",
+     "desc": "Pigmentary Demarcation Lines (PDL) are dark greenish or brownish patches of skin with distinct margins commonly seen over the cheek bones...",
+     "img": null
+    },
+    {
+     "slug": "acne-marks",
+     "name": "Acne marks",
+     "desc": "Acne marks (hyperpigmentation) are dark spots occurring after the pimples subside. Except for change in color, there is no change in texture of skin.",
+     "img": "/images/t/service-image-1664257645.webp"
+    }
+   ]
+  },
+  "pimples-acne": {
+   "slug": "pimples-acne",
+   "cat": "skin-treatment",
+   "name": "Pimples / Acne",
+   "title": "Pimples / Acne | Nirmal Skin & Hair Clinic",
+   "img": "/images/t/service-image-1662553025.webp",
+   "list": [
+    {
+     "slug": "acne-treatment",
+     "name": "Acne Treatment",
+     "desc": "Acne or Pimple is a common skin issue beginning from teenage till the early thirties...",
+     "img": "/images/t/service-image-1662553025.webp"
+    },
+    {
+     "slug": "body-acne",
+     "name": "Body Acne",
+     "desc": "Pimples or Acne can occur on the back; in fact, the back, buttocks, and thighs may be the only areas...",
+     "img": "/images/t/service-image-1665626043.webp"
+    }
+   ]
+  },
+  "sensitive-skin": {
+   "slug": "sensitive-skin",
+   "cat": "skin-treatment",
+   "name": "Sensitive Skin",
+   "title": "Sensitive Skin",
+   "img": "/images/t/service-image-1664257404.webp",
+   "list": [
+    {
+     "slug": "sensitive-skin-treatment",
+     "name": "Sensitive Skin",
+     "desc": "Sensitive Skin is a condition in which individual experiences abnormal, unpleasant sensations, viz.",
+     "img": "/images/t/service-image-1664257404.webp"
+    }
+   ]
+  },
+  "unwanted-hair-reduction": {
+   "slug": "unwanted-hair-reduction",
+   "cat": "treatments",
+   "name": "Unwanted Hair Reduction",
+   "title": "Unwanted Hair Reduction",
+   "img": "/images/t/service-image-1662578303.webp",
+   "list": [
+    {
+     "slug": "laser-hair-removal",
+     "name": "Laser Hair Removal",
+     "desc": "Laser hair reduction is one of the common aesthetic procedure done by men and women all over the world.",
+     "img": "/images/t/service-image-1662578303.webp"
+    }
+   ]
+  }
+ },
+ "pages": [
+  {
+   "slug": "acne-marks",
+   "name": "Acne marks",
+   "desc": "Acne marks (hyperpigmentation) are dark spots occurring after the pimples subside. Except for change in color, there is no change in texture of skin.",
+   "img": "/images/t/service-image-1664257645.webp",
+   "parent": "skin-treatment/pigments-spots",
+   "title": "Hyperpigmentation Treatment in Bangalore | Nirmal Skin and Hair Clinic",
+   "meta": "Hyperpigmentation Treatment in Bangalore: dark spots occurring after the pimples subside, skin texture remains the same. Visit now!",
+   "local": false
+  },
+  {
+   "slug": "acne-scar-treatment-in-bangalore",
+   "name": "Acne Scar Treatment in Bangalore",
+   "desc": "Scarring is a widely recognized fibrous process, sequelae of cutaneous inflammation in acne. It is a dermatologist’s addressed stubborn skin concern that often is…",
+   "img": "/images/t/service-image-1662553025.webp",
+   "parent": null,
+   "title": "Acne Scars",
+   "meta": null,
+   "local": true
+  },
+  {
+   "slug": "acne-treatment-in-bangalore",
+   "name": "Acne Treatment in Bangalore",
+   "desc": "Do you want clear acne free skin? If Yes, then this guide by a dermatologist will tell you all about acne, causes, and treatment in detail!",
+   "img": "/images/t/service-image-1664257645.webp",
+   "parent": null,
+   "title": "Acne Treatment",
+   "meta": null,
+   "local": true
+  },
+  {
+   "slug": "acne-treatment",
+   "name": "Acne Treatment",
+   "desc": "Acne or Pimple is a common skin issue beginning from teenage till the early thirties...",
+   "img": "/images/t/service-image-1662553025.webp",
+   "parent": "skin-treatment/pimples-acne",
+   "title": "Acne Treatment",
+   "meta": "Acne Treatment",
+   "local": false
+  },
+  {
+   "slug": "age-spots",
+   "name": "Age Spots",
+   "desc": "Age spots are also called as Sun spots, Solar Lentigines or Liver spots. Age spots are light to dark brown-colored spots and patches seen in exposed parts.",
+   "img": "/images/t/service-image-1664256055.webp",
+   "parent": "skin-treatment/pigments-spots",
+   "title": "Age Spots",
+   "meta": "Age Spots",
+   "local": false
+  },
+  {
+   "slug": "aging-skin",
+   "name": "Aging Skin",
+   "desc": "Aging Skin is a combination of features with pigmentation, wrinkles, grooves, open pores, sag, hallowness in some areas of face and bulges in other.",
+   "img": "/images/t/service-image-1664256366.webp",
+   "parent": "skin-treatment/aging-skin",
+   "title": null,
+   "meta": null,
+   "local": false
+  },
+  {
+   "slug": "anti-wrinkle-injection",
+   "name": "Anti Wrinkle Injection",
+   "desc": "Botulinum toxin injection is a popular and well-studied treatment for the relaxation of wrinkles.",
+   "img": "/images/t/service-image-1661711212_image.webp",
+   "parent": "skin-treatment/facial-wrinkles",
+   "title": "Anti Wrinkle Injection",
+   "meta": "Anti Wrinkle Injection",
+   "local": false
+  },
+  {
+   "slug": "baldness",
+   "name": "Baldness",
+   "desc": "Baldness or Androgenetic alopecia is a common cosmetic issue affecting both men and women as well as teenagers and adults.",
+   "img": "/images/t/service-image-1662578562.webp",
+   "parent": "hair-treatment/hair-fall",
+   "title": "Baldness",
+   "meta": "Baldness",
+   "local": false
+  },
+  {
+   "slug": "body-acne",
+   "name": "Body Acne",
+   "desc": "Pimples or Acne can occur on the back; in fact, the back, buttocks, and thighs may be the only areas...",
+   "img": "/images/t/service-image-1665626043.webp",
+   "parent": "skin-treatment/pimples-acne",
+   "title": null,
+   "meta": null,
+   "local": false
+  },
+  {
+   "slug": "chemical-peels",
+   "name": "Chemical peels",
+   "desc": "Chemical peels are an Office based procedure done by Dermatologists to treat various skin issues.",
+   "img": "/images/t/service-image-1662628228.webp",
+   "parent": "skin-treatment/facial-rejuvenation",
+   "title": "Chemical peels",
+   "meta": "Chemical peels",
+   "local": false
+  },
+  {
+   "slug": "dark-circles-treatment-in-bangalore",
+   "name": "Dark Circles Treatment in Bangalore",
+   "desc": "Under-eye dark circles are a common complaint nowadays. These can occur when one is fatigued, has nutritional deficiency, experiencing allergy, or is simply at more…",
+   "img": "/images/t/service-image-1661165898.webp",
+   "parent": null,
+   "title": "Dark Circles",
+   "meta": null,
+   "local": true
+  },
+  {
+   "slug": "dark-circles",
+   "name": "Dark Circles",
+   "desc": "Dark circles (Periorbital Hyperpigmentation) refer to darkening skin around the eyes. This is a very common skin condition in India across all age groups.",
+   "img": "/images/t/service-image-1664256913.webp",
+   "parent": "skin-treatment/pigments-spots",
+   "title": null,
+   "meta": null,
+   "local": false
+  },
+  {
+   "slug": "dark-underarms",
+   "name": "Dark Underarms",
+   "desc": "Dark underarms are one of the common skin concerns in men and women. Often there is mild skin textural variation along with color variation.",
+   "img": "/images/t/service-image-1664257147.webp",
+   "parent": "skin-treatment/pigments-spots",
+   "title": null,
+   "meta": null,
+   "local": false
+  },
+  {
+   "slug": "dermatologist-in-bangalore",
+   "name": "Dermatologist in Bangalore",
+   "desc": "Self-diagnosis and self-handling of your skin, hair, and nail conditions without any professional help can often fail. Many conditions can worsen if left untreated…",
+   "img": "/images/t/service-image-1662628228.webp",
+   "parent": null,
+   "title": "Dermatologist in Bangalore",
+   "meta": null,
+   "local": true
+  },
+  {
+   "slug": "freckles",
+   "name": "Freckles",
+   "desc": "Freckles are dark spots which commonly occur on sun-exposed parts of the face, viz., cheeks, nose and forehead.",
+   "img": "/images/t/service-image-1664256740.webp",
+   "parent": "skin-treatment/pigments-spots",
+   "title": null,
+   "meta": null,
+   "local": false
+  },
+  {
+   "slug": "gfc-treatment-in-bangalore",
+   "name": "GFC Treatment in Bangalore",
+   "desc": "It can be very distressing for anyone to experience hair thinning, hair loss, pigmentation problems, or premature skin aging concerns, especially for people dealing…",
+   "img": "/images/t/service-image-1661711212_image.webp",
+   "parent": null,
+   "title": "GFC treatment in Bangalore",
+   "meta": null,
+   "local": true
+  },
+  {
+   "slug": "hair-fall-treatment-in-bangalore",
+   "name": "Hair Fall Treatment in Bangalore",
+   "desc": "Hair fall is a natural phenomenon if only 50 to 100 hair strands are shed daily and over time replaced with new hair growth. It is normally a part of the hair growth…",
+   "img": "/images/t/service-image-1662578562.webp",
+   "parent": null,
+   "title": "Hair Fall Treatment in Bangalore",
+   "meta": null,
+   "local": true
+  },
+  {
+   "slug": "hydrafacial-in-bangalore",
+   "name": "HydraFacial in Bangalore",
+   "desc": "Everyone desires for a healthy, smooth, radiant, and youthful skin. Multiple skin care regimens can help achieve the same, but they require spending a fortune on…",
+   "img": "/images/t/service-image-1662579663.webp",
+   "parent": null,
+   "title": "HydraFacial",
+   "meta": null,
+   "local": true
+  },
+  {
+   "slug": "hydrafacial-md-treatment",
+   "name": "Hydrafacial MD™",
+   "desc": "Hydrafacial is one of the most trending and popular relaxing, indulgent facial skin treatment that deeply hydrates, detoxes, and rejuvenates the skin and makes the…",
+   "img": "/images/t/service-image-1662579663.webp",
+   "parent": null,
+   "title": "HydraFacial MD",
+   "meta": "HydraFacial MD",
+   "local": false
+  },
+  {
+   "slug": "laser-hair-removal-in-bangalore",
+   "name": "Laser Hair Removal in Bangalore",
+   "desc": "Having extra hair on the face or body parts that normally should have less hair, impacts one’s aesthetics and lowers one’s self-esteem and confidence. Thankfully,…",
+   "img": "/images/t/service-image-1662578303.webp",
+   "parent": null,
+   "title": "Laser Hair Removal",
+   "meta": null,
+   "local": true
+  },
+  {
+   "slug": "laser-hair-removal",
+   "name": "Laser Hair Removal",
+   "desc": "Laser hair reduction is one of the common aesthetic procedure done by men and women all over the world.",
+   "img": "/images/t/service-image-1662578303.webp",
+   "parent": "treatments/unwanted-hair-reduction",
+   "title": "Laser Hair Removal",
+   "meta": "Laser Hair Removal",
+   "local": false
+  },
+  {
+   "slug": "laser-toning",
+   "name": "Laser Toning",
+   "desc": "It’s a treatment wherein very low laser energy using a Q switched Nd YAG laser is passed on to the skin.",
+   "img": "/images/t/service-image-1662579663.webp",
+   "parent": "skin-treatment/pigments-spots",
+   "title": "Laser Toning",
+   "meta": "Laser Toning",
+   "local": false
+  },
+  {
+   "slug": "melasma-treatment",
+   "name": "Melasma",
+   "desc": "Melasma is a common pigmentation issue in India. Melasma presents as dark colored patches...",
+   "img": "/images/t/service-image-1664171632.webp",
+   "parent": "skin-treatment/pigments-spots",
+   "title": "Melasma Treatment",
+   "meta": "Melasma Treatment",
+   "local": false
+  },
+  {
+   "slug": "microneedle-radiofrequency-treatment",
+   "name": "Radiofrequency Microneedling",
+   "desc": "Microneedle Radiofrequency (MnRF) treatment is a novel Radiofrequency based treatment...",
+   "img": "/images/t/service-image-1661165898.webp",
+   "parent": "skin-treatment/acne-skin-resurfacing",
+   "title": "Radiofrequency Microneedling",
+   "meta": "Radiofrequency Microneedling",
+   "local": false
+  },
+  {
+   "slug": "microneedling-in-bangalore",
+   "name": "Microneedling in Bangalore",
+   "desc": "Microneedling is a minimally invasive procedure that can be used to treat a variety of dermatological conditions, such as scalp and facial skin conditions.…",
+   "img": "/images/t/service-image-1662555185.webp",
+   "parent": null,
+   "title": "Microneedling in Bangalore",
+   "meta": null,
+   "local": true
+  },
+  {
+   "slug": "pigmentary-demarcation-lines",
+   "name": "Pigmentary Demarcation Lines",
+   "desc": "Pigmentary Demarcation Lines (PDL) are dark greenish or brownish patches of skin with distinct margins commonly seen over the cheek bones...",
+   "img": "/images/t/service-image-1664256740.webp",
+   "parent": "skin-treatment/pigments-spots",
+   "title": null,
+   "meta": null,
+   "local": false
+  },
+  {
+   "slug": "sensitive-skin-treatment",
+   "name": "Sensitive Skin",
+   "desc": "Sensitive Skin is a condition in which individual experiences abnormal, unpleasant sensations, viz.",
+   "img": "/images/t/service-image-1664257404.webp",
+   "parent": "skin-treatment/sensitive-skin",
+   "title": "Sensitive Skin",
+   "meta": "Sensitive Skin",
+   "local": false
+  },
+  {
+   "slug": "skin-clinic-in-bangalore",
+   "name": "Skin Clinic in Bangalore",
+   "desc": "Nirmal Skin and Hair Clinic is a well-known dermatology clinic located in Vijayanagar, Bangalore, India. It is committed to providing the best skin care treatments…",
+   "img": "/images/t/service-image-1664256740.webp",
+   "parent": null,
+   "title": "Skin clinic in Bangalore",
+   "meta": null,
+   "local": true
+  },
+  {
+   "slug": "skin-doctor-in-bangalore",
+   "name": "Skin Doctor in Bangalore",
+   "desc": "When it comes to skin, hair, and nail care, you are always recommended to take professional advice from a dermatologist. But why so? What help can a skin doctor…",
+   "img": "/images/t/service-image-1664257404.webp",
+   "parent": null,
+   "title": "Skin Doctor in Bangalore",
+   "meta": null,
+   "local": true
+  },
+  {
+   "slug": "skin-specialist-in-bangalore",
+   "name": "Skin Specialist in Bangalore",
+   "desc": "Skin is the largest organ of our body, primarily acting as a protective shield against foreign bodies, and hazardous substances, as well as mechanical, physical, and…",
+   "img": "/images/t/service-image-1664256366.webp",
+   "parent": null,
+   "title": "Skin Specialist in Bangalore",
+   "meta": null,
+   "local": true
+  },
+  {
+   "slug": "tixel",
+   "name": "Tixel",
+   "desc": "Tixel is a novel technology which is based on thermo-mechanical-fractional ablation of the skin.",
+   "img": "/images/t/service-image-1662555185.webp",
+   "parent": "treatments/acne-scars",
+   "title": "Tixel",
+   "meta": "Tixel",
+   "local": false
+  }
+ ],
+ "videos": [
+  {
+   "slug": "Open-pores",
+   "name": "Open Pores",
+   "img": "/images/t/service_video-image-1661603526.webp",
+   "list": [
+    {
+     "name": "Is there any permanent solution for open pores?",
+     "video": "https://www.youtube.com/embed/W8Hgy_PcmxY"
+    }
+   ]
+  },
+  {
+   "slug": "skin-products",
+   "name": "Skin Products",
+   "img": "/images/t/service_video-image-1661710334.webp",
+   "list": [
+    {
+     "name": "Dos and don'ts while trying new skin products",
+     "video": "https://www.youtube.com/embed/EsNBMA9Pcvw"
+    }
+   ]
+  },
+  {
+   "slug": "skin-moles-looking-suspicious",
+   "name": "Skin Moles Looking Suspicious",
+   "img": "/images/t/service_video-image-1661710031.webp",
+   "list": [
+    {
+     "name": "Skin Moles Looking Suspicious",
+     "video": "https://www.youtube.com/embed/NSmJWa9euyc"
+    }
+   ]
+  },
+  {
+   "slug": "treatments-for-the-baldness",
+   "name": "Baldness",
+   "img": "/images/t/service_video-image-1661709777.webp",
+   "list": [
+    {
+     "name": "Treatments for the baldness",
+     "video": "https://www.youtube.com/embed/ga41W9NxKHo"
+    }
+   ]
+  },
+  {
+   "slug": "hairfall",
+   "name": "Hairfall",
+   "img": "/images/t/service_video-image-1661631992.webp",
+   "list": [
+    {
+     "name": "What oral supplements can control hair fall?",
+     "video": "https://www.youtube.com/embed/jn6pnNGCMIc"
+    }
+   ]
+  },
+  {
+   "slug": "cellulite",
+   "name": "Types of Cellulite",
+   "img": "/images/t/service_video-image-1661631224.webp",
+   "list": [
+    {
+     "name": "Types of Cellulite",
+     "video": "https://www.youtube.com/embed/_QEz_OjlSFE"
+    },
+    {
+     "name": "Does treatment work for Cellulite",
+     "video": "https://www.youtube.com/embed/NzUJ6vsv7Bk"
+    },
+    {
+     "name": "Causes of Cellulite",
+     "video": "https://www.youtube.com/embed/HNIvpRCZ0XY"
+    },
+    {
+     "name": "Cellulite: Types, Treatment, Causes",
+     "video": "https://www.youtube.com/embed/_sCfBaCg_6I"
+    }
+   ]
+  },
+  {
+   "slug": "glowing-skin-on-neck",
+   "name": "Tips for glowing skin on neck",
+   "img": "/images/t/service_video-image-1661630906.webp",
+   "list": [
+    {
+     "name": "Tips for glowing skin on neck",
+     "video": "https://www.youtube.com/embed/3XT1oWngGss"
+    }
+   ]
+  },
+  {
+   "slug": "chemical-peels",
+   "name": "Chemical Peels",
+   "img": "/images/t/service_video-image-1661629297.webp",
+   "list": [
+    {
+     "name": "MYTH BUSTED - Do Chemical Peels burn your skin?",
+     "video": "https://www.youtube.com/embed/s55oyW0zmzs"
+    }
+   ]
+  },
+  {
+   "slug": "suntan",
+   "name": "Suntan",
+   "img": "/images/t/service_video-image-1661628992.webp",
+   "list": [
+    {
+     "name": "How to remove suntan?",
+     "video": "https://www.youtube.com/embed/mLz25iZRsSI"
+    }
+   ]
+  },
+  {
+   "slug": "puberty-pigmentation",
+   "name": "Puberty Pigmentation",
+   "img": "/images/t/service_video-image-1661628585.webp",
+   "list": [
+    {
+     "name": "Puberty Pigmentation",
+     "video": "https://www.youtube.com/embed/hZ-27Incm7c"
+    }
+   ]
+  },
+  {
+   "slug": "microneedling",
+   "name": "Micro-needling",
+   "img": "/images/t/service_video-image-1661603918.webp",
+   "list": [
+    {
+     "name": "How does a Micro needling fractional radio frequency work?",
+     "video": "https://www.youtube.com/embed/cp5AKRQ1-G8"
+    }
+   ]
+  },
+  {
+   "slug": "eczema",
+   "name": "Eczema",
+   "img": "/images/t/service_video-image-1661544043.webp",
+   "list": [
+    {
+     "name": "Everything you need to know about Eczema | Dr. KC Nischal",
+     "video": "https://www.youtube.com/embed/9j0pqVANs0c"
+    }
+   ]
+  },
+  {
+   "slug": "pre-bridal-treatment",
+   "name": "Pre Bridal Treatment",
+   "img": "/images/t/service_video-image-1661603028.webp",
+   "list": [
+    {
+     "name": "Pre Bridal Treatment",
+     "video": "https://www.youtube.com/embed/CMt_fP4mRMQ"
+    }
+   ]
+  },
+  {
+   "slug": "pigmented-contact-dermatitis",
+   "name": "Pigmented Contact Dermatitis",
+   "img": "/images/t/service_video-image-1661602361.webp",
+   "list": [
+    {
+     "name": "Pigmented Contact Dermatitis",
+     "video": "https://www.youtube.com/embed/MmUgFg92m_g"
+    }
+   ]
+  },
+  {
+   "slug": "5-Tips-that-can-prevent-ageing",
+   "name": "5 Tips that can prevent ageing",
+   "img": "/images/t/service_video-image-1661601773.webp",
+   "list": [
+    {
+     "name": "5 Tips that can prevent ageing",
+     "video": "https://www.youtube.com/embed/11bfJ3iDTkY"
+    }
+   ]
+  },
+  {
+   "slug": "acne-scars",
+   "name": "Acne Scars",
+   "img": "/images/t/service_video-image-1661601114.webp",
+   "list": [
+    {
+     "name": "How can i get rid of my acne scars?",
+     "video": "https://www.youtube.com/embed/WnqL1YRWvGw"
+    }
+   ]
+  },
+  {
+   "slug": "dandruff",
+   "name": "Dandruff",
+   "img": "/images/t/service_video-image-1661600886.webp",
+   "list": []
+  },
+  {
+   "slug": "laser-hair-removal",
+   "name": "Laser Hair Removal",
+   "img": "/images/t/service_video-image-1661546620.webp",
+   "list": [
+    {
+     "name": "Laser Hair Removal Explained | Dr Urmila Nischal",
+     "video": "https://www.youtube.com/embed/knv5Db3hUtA"
+    }
+   ]
+  },
+  {
+   "slug": "glowing-skin",
+   "name": "Maintain healthy and glowing skin",
+   "img": "/images/t/service_video-image-1661545802.webp",
+   "list": [
+    {
+     "name": "Maintain healthy and glowing skin",
+     "video": "https://www.youtube.com/embed/qBViTfQb8go"
+    }
+   ]
+  },
+  {
+   "slug": "dermal-filler-procedure",
+   "name": "Dermal Filler",
+   "img": "/images/t/service_video-image-1661544394.webp",
+   "list": [
+    {
+     "name": "Dermal filler procedure explained by Dr. K C Nischal",
+     "video": "https://www.youtube.com/embed/37rgH5VY3rg"
+    },
+    {
+     "name": "What are all the indications of dermal filler therapy?",
+     "video": "https://www.youtube.com/embed/AaR4_OyalH0"
+    },
+    {
+     "name": "How is dermal filler procedure done?",
+     "video": "https://www.youtube.com/embed/FbXZvECwMmI"
+    }
+   ]
+  },
+  {
+   "slug": "acne",
+   "name": "Acne Treatment",
+   "img": "/images/t/service_video-image-1661512448.webp",
+   "list": [
+    {
+     "name": "Can one treat Acne permanently by Dr Urmila Nischal",
+     "video": "https://www.youtube.com/embed/y7UjfGUSaC8"
+    },
+    {
+     "name": "Pharmacological management of acne",
+     "video": "https://www.youtube.com/embed/k6VEGPQV81A"
+    }
+   ]
+  }
+ ],
+ "blogs": [
+  {
+   "slug": "a-guide-on-seborrheic-dermatitis-and-its-treatment",
+   "name": "A Guide on Seborrheic Dermatitis and Its Treatment",
+   "desc": "Seborrheic Dermatitis is a commonly occurring general dermatologic concern, mainly affecting one’s scalp and manifesting as inflamed skin, scaly patches, and persistent dandruff.",
+   "date": "2024-02-29",
+   "author": "Dr. Urmila Nischal",
+   "img": "/images/t/service_category-image-1663582241.webp",
+   "meta": "A Guide on Seborrheic Dermatitis and Its Treatment"
+  },
+  {
+   "slug": "how-to-get-rid-of-keratosis-pilaris",
+   "name": "How To Get Rid of Keratosis Pilaris?",
+   "desc": "Keratosis pilaris, familiar among people as “chicken skin”, is a commonly occurring skin condition characterized by patches of rough bumps on the skin.",
+   "date": "2024-02-28",
+   "author": "Dr. Urmila Nischal",
+   "img": "/images/t/service-image-1665626043.webp",
+   "meta": "How To Get Rid of Keratosis Pilaris?"
+  },
+  {
+   "slug": "how-to-treat-butt-acne",
+   "name": "How To Treat Butt Acne?",
+   "desc": "Butt acne is a pretty common skin condition characterized as bumps that appear like pimples on the buttocks of a person, but are not pimples.",
+   "date": "2024-02-27",
+   "author": "Dr. Urmila Nischal",
+   "img": "/images/t/service-image-1662553025.webp",
+   "meta": "How To Treat Butt Acne?"
+  }
+ ],
+ "testimonials": [
+  {
+   "name": "Shilpa Basavaraj",
+   "text": "It's a perfect place for skin problems. Been visiting Dr. Urmila since 8-10 years and all her recommendations made my skin feel young, soft and acne free. Dr. Urmila addresses all your concerns, soft spoken and always welcomes with a sweet smile. Never hesitate to visit this place. Can provide more than 5.",
+   "initials": "SB",
+   "rating": 5
+  },
+  {
+   "name": "Pratiksha Anchalia",
+   "text": "Got a mouse mask and it was very soothing and cooling. Best for sensitive skin. They also have really good service for microneedling.",
+   "initials": "PS",
+   "rating": 5
+  },
+  {
+   "name": "Nihaal Kuchangi",
+   "text": "I have been a client of the clinic for over a year now, and it has helped me maintain and improve greatly the health of both my skin and hair. After each consultation over a process of a few months, the doctors have better understood the problems faced by my skin and hair, closely understand your needs may it be dry skin, acene, dandruff or hair thinning and helped me build the right habits for addressing it help you achieve the best possible skin and hair",
+   "initials": "NK",
+   "rating": 5
+  },
+  {
+   "name": "Anuja Anu",
+   "text": "Hello I have taken laser hair reduction n miss Asha was very cooperative and supportive and the results are excellent as suggested by the Dr. Urmila Nischal most recommended thank u.",
+   "initials": "AA",
+   "rating": 5
+  },
+  {
+   "name": "Sapna E",
+   "text": "Highly professional and very genuine. Saw amazing results. Mit money minded at all, they focus more on the results. Although you might feel it is expensive at the beginning but it is worth the services and consultation.",
+   "initials": "SE",
+   "rating": 5
+  },
+  {
+   "name": "Aditya Kumar",
+   "text": "Doctors are good and well-versed experienced, friendly and knowledgeable. Treatment and medicines are costly but effective, I have seen positive results. It’s been nearly 6-7 months for me taking treatment for both face and hair, overall great progress and results. These are time taking and expensive treatments so be well prepared for it.",
+   "initials": "AK",
+   "rating": 5
+  },
+  {
+   "name": "Suraj Patil",
+   "text": "Nirmal Clinic is one of the best in Bangalore. Doctors are too good. I got my hair removal procedure done. Amazing results.",
+   "initials": "SP",
+   "rating": 5
+  },
+  {
+   "name": "Snehal Bahaddur Desai",
+   "text": "This is one of the best skin and hair clinic I have visited. Dr Nischal is the best when it comes to treating skin and hair problems. I highly recommend this place for its genuine response and treatment. A must try for people with hair fall problems.",
+   "initials": "SD",
+   "rating": 5
+  },
+  {
+   "name": "Manjula Hiremani",
+   "text": "It's been a year...finally I'm going to review about Nirmal skin and hair clinic...I have taken treatment for scar on my cheek(laser tonning).and for hair(GFC) also....Before getting treatment I have no hopes bcz I consulted many doctors...but when I met Dr.Nischal sir... The whole scenario is changed..he explains very well and very great knowlege.. Even Dr.Sindhu mam and Dr.kriti mam also helped me lot..Now my skin routine has completely changed.. I'm getting many compliments for healthy glowing skin..and when come to GFC for hair I'm getting slower results bcz we know hair treatments starts to work slowly... even staffs are very good nice service...the one who wants great results should visit Nirmal skin clinic...but with patiently nothing will happen in one day...so be patient and one should aware skin treatments are bit expensive be prepare for that...Thank you to all",
+   "initials": "MH",
+   "rating": 5
+  },
+  {
+   "name": "Amulya J Shetty",
+   "text": "Better late than never! Dr. Nischal and Urmila have been my go-to since 2010 for all skin and hair related things. Genuine, excellent service, and consistently awesome. Highly recommend this clinic without hesitation!",
+   "initials": "AS",
+   "rating": 5
+  },
+  {
+   "name": "Hitesh",
+   "text": "A very calm and friendly approach by the doctor for looking up my allergies. Time well spent it also provides good products and creams for your concerns at the clinic itself.",
+   "initials": "H",
+   "rating": 5
+  },
+  {
+   "name": "Shree Ganga",
+   "text": "Dr. Urmila doesn't only prescribe medicines but also educates us about the issue. She's a doctor with good patience and treats excellently.",
+   "initials": "SG",
+   "rating": 5
+  },
+  {
+   "name": "Shamili Mahendran",
+   "text": "I have been consulting Doctor for more than 6+ years . He has been one of the best doctor i have come across.. Very approachable and polite My skincare is taken care well.",
+   "initials": "SM",
+   "rating": 5
+  },
+  {
+   "name": "Manjushree B S",
+   "text": "Dr urmila is a very nice and kind person.she looks into our problem very keenly and gives a perfect solution. Thanks for ur team.",
+   "initials": "MS",
+   "rating": 5
+  },
+  {
+   "name": "Poornima Hiremath",
+   "text": "I have been using their services for over 5 years for all my skin related problems and have never been disappointed. Dr Nischal follows a logical approach and very patient in making sure we are relieved of our symptoms effectively. Their support staff are informative and the procedures are performed with utmost care. Kudos to Arrsha for her precision in extraction ans laser hair reduction techniques.",
+   "initials": "PH",
+   "rating": 5
+  },
+  {
+   "name": "Ashritha G",
+   "text": "I had an exceptional experience at the Nirmal skin and hair clinic. The doctors and staff demonstrated remarkable expertise, proving to be both helpful and knowledgeable. The consultation was not only effective but also resulted in the successful treatment of my airborne dermatitis and I am seeing a significant improvement in my acne marks. I appreciate the clinic's commitment to providing quality care and would highly recommend their services.",
+   "initials": "AG",
+   "rating": 5
+  },
+  {
+   "name": "Sharanya Satish",
+   "text": "My journey with Dr Nishchal has begin since my student days , sir s very polite n patient in listening and he gives the best treatment, all the treatment are good here may it b laser or prp for hair fall, clinic ambience is awesome, I recommend this place to everyone, everyone here are approachable n kind,most of the times m attended by Ms savitha ,she is very good and humble",
+   "initials": "SS",
+   "rating": 5
+  },
+  {
+   "name": "Syeda huda Ferheen",
+   "text": "I have had an amazing experience with Dr Nischal and his staff... His staff is too frndly n very polite there service is really very good. Dr Nischal just made my skin wow amd i had a.. Plenty of hair fall which has stopped.... I can just trust them blindly..... They r just amazing",
+   "initials": "SF",
+   "rating": 5
+  },
+  {
+   "name": "Maheshwari H",
+   "text": "I highly recommend Dr Urmila ma’am for any kind of skin related issue .Urmila ma’am is very friendly and will listen to your issue very calmly ..staff here are too kind ..have been visiting here since 2years ..the results are amazing",
+   "initials": "MH",
+   "rating": 5
+  },
+  {
+   "name": "Parimala Chetan",
+   "text": "Great place for all skin related problems. Very happy to receive effective treatment for skin pigmentation. Dr. Nischal is very experienced doctor . I wish to thank Arati for caring and makes me comfortable very visit.",
+   "initials": "PC",
+   "rating": 5
+  },
+  {
+   "name": "Karina Bhaskar",
+   "text": "I did my laser hair removal with Dr. Urmila! She has also helped me with my skin and I have seen I significant improvement with my acne and scars. I found everything very smooth and comforting. I would highly recommend others to come here for both laser and consultation. The staff as well were very kind and helpful.",
+   "initials": "KB",
+   "rating": 5
+  },
+  {
+   "name": "Rashmi Gowda",
+   "text": "Very good environment with friendly staff. Treatment suggested by Urmila doctor was very good had contacted for laser treatment and toning..overall happy with treatment and staff. Would definitely recommend to everyone",
+   "initials": "RG",
+   "rating": 5
+  },
+  {
+   "name": "John P K",
+   "text": "Dr. Nischal and Dr. Urmila are excellent, friendly Polite. My sister had Sebaceous cysts on her right hand. Excellent treatment was provided. The staff members are humble and polite. Thank you all!",
+   "initials": "J K",
+   "rating": 5
+  },
+  {
+   "name": "Monica srinivasalu",
+   "text": "I had Taken a treatment with the Doctor Urmila for DPNS and Acne scars, I felt very Good Results with in a month. I Highly Recommend to consult this doctor, very Genuine and friendly behaviour.",
+   "initials": "MS",
+   "rating": 5
+  },
+  {
+   "name": "Rashmitha (Verified)",
+   "text": "Visited Dr. Urmila Nischal (Dermatologist) For Acne / Pimples Treatment Good and friendliness with her she cares each and everyone in same way ? A good place to solve the acne and pimples",
+   "initials": "R",
+   "rating": 5
+  },
+  {
+   "name": "Sush (Verified)",
+   "text": "Visited Dr. K.C. Nischal (Dermatologist) Dr. Nischal is an amazing doctor and is very good at his work. Before meeting him I was in so much pain and my skin was blistering. It’s been 5 days with his treatment, blistering has reduced and new skin is coming up and feels like his medicines are magic. He is very approachable, I contacted him through phone for a follow-up and he suggested the next steps on how to protect the skin.",
+   "initials": "S",
+   "rating": 5
+  },
+  {
+   "name": "PAMPANNAGOWDAV PATIL",
+   "text": "Visited Dr. K.C. Nischal (Dermatologist) For Stretch Marks TreatmentLaser Hair Removal I had visited for consultation wrt issues of hairfall and stretch marks..1)The doctor was very cordial2)He took every minute details like genetics, lifestyle, exercise, food habits etc to be able to decide the root cause of the problem3)My problem and the procedure of treatment for the same was explained to me. Over all satisfied with the assurances I got...",
+   "initials": "PP",
+   "rating": 5
+  },
+  {
+   "name": "Ranjeet R",
+   "text": "I am very happy with the skin treatment obtained from Dr. Nischal Sir. I have been consulting since 9 years, all the treatments were excellently performed. I have got very good results from laser and RF. Doctor is very friendly and supportive. I strongly recommend Dr. Nischal if you are willing to get the best results on ur skin problems.",
+   "initials": "RR",
+   "rating": 5
+  },
+  {
+   "name": "Swetha Reddy",
+   "text": "Have never met a more courteous and knowledgeable Doctor. I was unable to get my diagnosis right from many doctors, but Dr. Nischal was able identify the problem and gave me the treatment. Thank you.",
+   "initials": "SR",
+   "rating": 5
+  },
+  {
+   "name": "Vani H Umesh",
+   "text": "Great place for all your skin and hair related problems. Doctors and staff are so friendly. Dr. Urmilla explains about the problem and treatment very well. And you could see the visible results in a short span which is gonna last long. I recommend you to visit this place. You can book your appointment via phone call a day before for a quick consultation. The place is very cosy and maintained very well.",
+   "initials": "VU",
+   "rating": 5
+  },
+  {
+   "name": "Chaithra C S",
+   "text": "The clinic is very clean and hygienic. The doctors are highly qualified and professional. They have immense knowledge in dermatology. Their patience is very much appreciable. The treatment is equally good. They use the latest technology. It's an added advantage that the medicines are available then and there only. The assistants are very gentle and caring. It's a very good place for the treatment of skin and hair related issues.",
+   "initials": "CS",
+   "rating": 5
+  },
+  {
+   "name": "Rakshitha urs",
+   "text": "I have visited Urmila doctor for my hair treatment. The best decision I have ever made, progressive hair growth as I am following the instructions given by her. I advise evryone to trust her and visit the hospital and if you follow the treatment persistently you will be able to see the best results.",
+   "initials": "RS",
+   "rating": 5
+  },
+  {
+   "name": "LAXMI.T.S Tgd",
+   "text": "I felt really good visiting the clinic. I have been consulting Dr. Urmila for my skin and hair. I have seen visible result and seen really good improvement. Dr. Urmila is very genuine friendly and down to earth person and the staffs are also really caring and patience.",
+   "initials": "LS",
+   "rating": 5
+  },
+  {
+   "name": "Maheshwari H",
+   "text": "Dr. Urmila is the best dermatologist I have come across. I have been dealing with acne from a long time and have got great results. Dr. Urmila is very humble and identifies the root cause of your problem and then prescribes the treatment ..clinic is clean and hygienic .staff is very friendly, well trained and disciplined.",
+   "initials": "MH",
+   "rating": 5
+  },
+  {
+   "name": "Vinay K H",
+   "text": "Pleasant experience, Dr. Urmila is very nice person, she root the cause of the issue and address that so that we can understood reality of the problem. I took appointment to cutis's but changed last moment as my friend suggested to visit here. I will write one more review explaining the results.",
+   "initials": "VH",
+   "rating": 5
+  },
+  {
+   "name": "Harish Bhandary",
+   "text": "Consulted Dr Nischal and Dr Urmila Nischal for my skin and hair loss problem and started with the treatment and medications as they prescribed and got excellent results. I strongly recommend both the doctors.Anyone who is concern with skin and hair problem should consult Nirmal skin clinic doctors. It's value for your money, as well save your money from wasting in other places without results. Thank you doctors and team.",
+   "initials": "HB",
+   "rating": 5
+  },
+  {
+   "name": "PAVAN D",
+   "text": "I recommend Dr.Urmila ma’am for any kind of skin problems. Ma’am has treated me to overcome my face pigmentations problem and pimples. My face is very clear now. She listens to your problems with lot of patience. She always prescribes natural medicines and try to resolve problems without much chemicals. I have been to multiple doctors in Bangalore earlier. I rate Dr.Urmila as the top ranked. Please continue this service and bring smile on many more faces Dr.Urmila ma’am. God bless!!",
+   "initials": "PD",
+   "rating": 5
+  },
+  {
+   "name": "Vedika Nidsale",
+   "text": "Nirmal skin clinic has always been a very welcoming place to me. I’ve been visiting Nirmal skin clinic since 2 years now.Dr. Nischal and Dr. Urmila are truly an amazing doctors and I wouldn’t trust anyone else to address all my skin care issues. The doctors are very knowledgeable,very professional & cooperative. They’re playing a vital role helping me to keep my skin look better and healthy. A big shout out to the staff who adds extra gentle care to your services or procedures.",
+   "initials": "VN",
+   "rating": 5
+  },
+  {
+   "name": "Anjali Halemane",
+   "text": "Ever since I have started consulting Dr.Urmila Nischal, my skin has improved a great deal. Right from working on my acne issues and scars, everything prescribed by her has worked wonders. She is very friendly and answers all our queries with a lot of patience. They have well-trained staff who are very gentle and courteous to anyone who visits. My overall experience has been great so far. Thank you!",
+   "initials": "AH",
+   "rating": 5
+  },
+  {
+   "name": "Manjunatha N",
+   "text": "Very nice clinic very supportive doctor and staff as well very expensive though usually wait is there for long hours cz its usually busy and appointments are usually required but the treatment offered is also sophisticated and overall it is a good experience and they provide discount on medications too so yea good experience overall.",
+   "initials": "MN",
+   "rating": 5
+  },
+  {
+   "name": "Meghana Kashyap",
+   "text": "Visited Dr. Urmila Nischal (Dermatologist) For Acne / Pimples TreatmentSun Spots, Age Spots, And Other Pigmented Lesions I have been consulting Dr. Urmila Nischal for over 2 months. She is excellent in her approach to the patients. She exactly knows the kind of treatment to be given to the patient. And not to mention she is a super friendly doctor who makes you comfortable to share your concerns. Her treatment has shown results in a month and I am definitely going to continue going to her for any kind of concern that I may have. My acne marks have reduced considerably. Happy with her treatment so far.",
+   "initials": "MK",
+   "rating": 5
+  },
+  {
+   "name": "Girija Subbaram",
+   "text": "A very good dermatologist who is very friendly and well-mannered gentleman. Actually I suffered a lot due to herpes. I had lot of scars and marks on my face. Everything is cured so neatly without any mark on my face. Very happy to take treatment with such a good doctor. Thanks a lot to him.",
+   "initials": "GS",
+   "rating": 5
+  },
+  {
+   "name": "Sukanya Supriya",
+   "text": "I was fed up with my skin and my neighbour preferred me Nirmal Skin Care Doctor Urmila madam is very friendly and so polite in asking the problem and provided good advice and suggestions it was a pleasure experience ?Thank you so much ...",
+   "initials": "SS",
+   "rating": 5
+  },
+  {
+   "name": "Sanjana Shivashankar",
+   "text": "I've know Dr.Nischal and Dr. Urmila from a long time. They are my go to for any problem related to skin and hair. Their service is really good and commendable. The staff are friendly and accommodating. Definitely the best dermatologists in town",
+   "initials": "SS",
+   "rating": 5
+  },
+  {
+   "name": "Girija Subbaram",
+   "text": "A very good dermatologist who is very friendly and well mannered gentleman. Actually I suffered a lot due to herpes. I had lot of scars and marks on my face. Everything is cured so neatly without any mark on my face. Very happy to take treatment with such a good doctor. Thanks a lot to him.",
+   "initials": "GS",
+   "rating": 5
+  },
+  {
+   "name": "Geetha Singi",
+   "text": "Have been visiting this clinic for more than four years for all my skin concerns. The best doctor in Bengaluru understands the skin needs and is excellent in face contouring. Best place to get your PRP for hair regrowth and botox and filler treatment.",
+   "initials": "GS",
+   "rating": 5
+  },
+  {
+   "name": "Suma Dhanvanthri",
+   "text": "She is really a very good doctor. She listens to us with lots of patience and gives us an exact solution she uses the latest technology for lasik hair removal. I definitely recommend her for all your skin and hair problems. Thank you very much.",
+   "initials": "SD",
+   "rating": 5
+  },
+  {
+   "name": "Stella Mary",
+   "text": "Hi everyone. my greetings to all of you. i am very much satisfied for the treatment of my hair with Dr. Urmila. She is so admiring and caring. My hair fall is very much reduced now. It's growing and I am happy with that. The staff are very hospitable and good service.Thank you so much.",
+   "initials": "SM",
+   "rating": 5
+  },
+  {
+   "name": "Manasa D (Verified)",
+   "text": "Visited Dr. Urmila Nischal (Dermatologist) For Peel, Polishing, Lasers I've had appointments with both the doctors. Both are very courteous and very patient. I've had a very good experience with them so far. The treatment that I've received has been pretty effective too. I would definitely recommend this clinic to my family and friends.",
+   "initials": "MD",
+   "rating": 5
+  },
+  {
+   "name": "Karthik (Verified)",
+   "text": "Visited Dr. Urmila Nischal (Dermatologist) For Acne/ Pimple Scars Treatment Very well maintained and hygienic facility. I have acne scars, my skin has improved a lot. The treatment is still going on. The doctor was very helpful in clearing all my queries. A shout out to Dr. Urmila Nischal the clinic and staff. Definitely recommend please visit the clinic with acne and skin-related issues.",
+   "initials": "K",
+   "rating": 5
+  },
+  {
+   "name": "Radha V.B. (Verified)-",
+   "text": "Visited Dr. K.C. Nischal (Dermatologist) For Acne / Pimples TreatmentScar Treatment I consulted Dr.K.C.Nischal sir, he is very friendly and heard my problems with more patience.. I get a better solution for my Keloid problem, more than this now a days my face is glowing than previous because of this I feel very happy.. Thank you so much sir.",
+   "initials": "RB",
+   "rating": 5
+  },
+  {
+   "name": "Suraksha M (Verified)",
+   "text": "Visited Dr. Urmila Nischal (Dermatologist) For Fungal Infection TreatmentAcne / Pimples Treatment Doctor is friendly and the treatment helped me.Also gave me information of how to stop or get rid of the problems in future permanently.",
+   "initials": "SM",
+   "rating": 5
+  }
+ ],
+ "featured": [
+  "Aditya Kumar",
+  "Sapna E",
+  "Anuja Anu"
+ ],
+ "testimonialVideos": [
+  {
+   "name": "Pigments & Spots",
+   "video": "https://www.youtube.com/embed/39CsAw_xlSk"
+  }
+ ],
+ "seo": {
+  "about-nirmal-skin-hair-clinic": {
+   "title": "Top Skin clinic in Vijayanagar| Nirmal Skin and Hair Clinic",
+   "desc": "Nirmal Skin and Hair Clinic, an Aesthetic and Dermotology Center dedicated to effeciently treating skin and hair realated imperfectious. Consult now!"
+  },
+  "bookanappointment": {
+   "title": "Book An Appointment | Nirmal Skin & Hair Clinic",
+   "desc": "Book An Appointment at Nirmal Skin & Hair Clinic"
+  },
+  "contact-us": {
+   "title": "Contact Us | Nirmal Skin & Hair Clinic",
+   "desc": "Get in touch with Nirmal Skin & Hair Clinic for skin and hair-related problems, as well as any other information you need. Consult with us now."
+  },
+  "home": {
+   "title": "Nirmal Skin & Hair Clinic | Rejuvenate & Reinvent your Skin and Hair",
+   "desc": "Nirmal Skin & Hair Clinic provide personalized treatments for glowing, Rejuvenate & Reinvent your Skin and Hair. Book an appointment today!"
+  },
+  "our-team": {
+   "title": "Our Team | Nirmal Skin & Hair Clinic",
+   "desc": "Check out our team at Nirmal Skin & Hair Clinic and consult now."
+  }
+ }
+}
